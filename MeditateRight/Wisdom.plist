@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>text</key>
+			<string>There is no such thing as a bad meditation. A "bad" meditation is only the one you didn't do.</string>
+			<key>tags</key>
+			<array>
+				<string>general</string>
+				<string>distraction</string>
+			</array>
+		</dict>
+		<dict>
+			<key>text</key>
+			<string>The struggle is meditation. If you spent 20 minutes being distracted and realized it 20 times, you performed 20 reps of mindfulness.</string>
+			<key>tags</key>
+			<array>
+				<string>distraction</string>
+				<string>stick</string>
+			</array>
+		</dict>
+		<dict>
+			<key>text</key>
+			<string>Pain is inevitable. But the more you watch the pain's birth and death, the more you internalize its transitory nature.</string>
+			<key>tags</key>
+			<array>
+				<string>pain</string>
+				<string>physical</string>
+			</array>
+		</dict>
+		<dict>
+			<key>text</key>
+			<string>Often, the resistance to sitting is the very thing that needs to be observed.</string>
+			<key>tags</key>
+			<array>
+				<string>general</string>
+				<string>stick</string>
+				<string>restlessness</string>
+			</array>
+		</dict>
+		<dict>
+			<key>text</key>
+			<string>Approach every meditation as though it's your first. Time meditated should not be the focus.</string>
+			<key>tags</key>
+			<array>
+				<string>general</string>
+			</array>
+		</dict>
+		<dict>
+			<key>text</key>
+			<string>These are pointers, not laws. If a chair or lying down is what achieves stillness today, adapt without guilt.</string>
+			<key>tags</key>
+			<array>
+				<string>physical</string>
+				<string>general</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
